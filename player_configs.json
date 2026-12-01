@@ -721,6 +721,14 @@
       "aliases": [
         "fe40e19e"
       ]
+    },
+    "e7620c75": {
+      "sig": "JA(25,6563,INPUT)",
+      "nClass": "Mm",
+      "sts": 20786,
+      "aliases": [
+        "fcdaf950"
+      ]
     }
   }
 }
