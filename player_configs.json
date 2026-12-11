@@ -769,6 +769,14 @@
       "aliases": [
         "2b8b6d02"
       ]
+    },
+    "b6fad11a": {
+      "sig": "Ae(17,8744,INPUT)",
+      "nClass": "op",
+      "sts": 20795,
+      "aliases": [
+        "9ffc6c7c"
+      ]
     }
   }
 }
