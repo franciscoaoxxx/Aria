@@ -777,6 +777,14 @@
       "aliases": [
         "9ffc6c7c"
       ]
+    },
+    "6a2b8527": {
+      "sig": "fm(8,3275,INPUT)",
+      "nClass": "Xo",
+      "sts": 20796,
+      "aliases": [
+        "8241ad7e"
+      ]
     }
   }
 }
