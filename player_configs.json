@@ -785,6 +785,14 @@
       "aliases": [
         "8241ad7e"
       ]
+    },
+    "fa0822aa": {
+      "sig": "yb(9,4898,INPUT)",
+      "nClass": "wb",
+      "sts": 20800,
+      "aliases": [
+        "40d9f448"
+      ]
     }
   }
 }
