@@ -801,6 +801,14 @@
       "aliases": [
         "c6798a6f"
       ]
+    },
+    "32ecd6ef": {
+      "sig": "Eu(1,1941,INPUT)",
+      "nClass": "qL",
+      "sts": 20802,
+      "aliases": [
+        "ae204376"
+      ]
     }
   }
 }
